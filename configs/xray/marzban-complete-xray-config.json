@@ -32,7 +32,8 @@
       "protocol": "vless",
       "settings": {
         "clients": [],
-        "decryption": "none"
+        "decryption": "none",
+        "fallbacks": []
       },
       "streamSettings": {
         "network": "tcp",
@@ -47,7 +48,10 @@
           "privateKey": "wBY5haXVkamu_7n8UCQxuFtAu-uRBOMCbtBVpPSK52E",
           "shortIds": [
             "0e00a4007bf18576"
-          ]
+          ],
+          "minClientVer": "1.8.0",
+          "maxClientVer": "",
+          "maxTimeDiff": 0
         },
         "tcpSettings": {}
       },
