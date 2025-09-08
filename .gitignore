@@ -1,0 +1,40 @@
+# 临时文件
+*.tmp
+*.temp
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# 敏感配置文件
+**/secrets/
+**/*.key
+**/*.pem
+**/*.p12
+**/password.txt
+**/credentials.*
+
+# 备份文件
+*.backup
+*.bak
+*.old
+
+# 日志文件
+*.log
+logs/
+
+# 缓存文件
+.cache/
+__pycache__/
+*.pyc
+
+# 测试输出
+test_results/
+coverage/
+
+# 本地环境配置
+.env.local
+config.local.*
+
+# 系统文件
+Thumbs.db
